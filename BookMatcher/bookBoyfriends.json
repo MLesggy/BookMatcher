@@ -1,0 +1,8 @@
+
+[
+  { "id": 1, "name": "Rhysand", "age": 500, "imageName": "rhysand" },
+  { "id": 2, "name": "Kylar", "age": 21, "imageName": "kylar" },
+  { "id": 3, "name": "Xaden", "age": 23, "imageName": "xaden" },
+  { "id": 4, "name": "Zade", "age": 25, "imageName": "zade" },
+
+]
